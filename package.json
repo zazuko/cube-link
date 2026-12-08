@@ -56,7 +56,7 @@
     "barnard59": "^5.0.5",
     "barnard59-base": "^2.5.1",
     "barnard59-cube": "^1.4.10",
-    "barnard59-formats": "^2.1.2",
+    "barnard59-formats": "^4.0.5",
     "barnard59-http": "^2.1.0",
     "barnard59-sparql": "^2.3.0",
     "eslint": "^9.39.4",
